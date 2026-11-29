@@ -149,7 +149,7 @@ export const Scene1Hero: React.FC = () => {
         >
           Some Places Are<br />
           <span style={{ color: 'transparent', WebkitTextStroke: '1px #fff' }}>Meant To Be</span><br />
-          Discovered
+          Rediscovered
         </h1>
 
         <p
